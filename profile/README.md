@@ -10,7 +10,7 @@
 
 </div>
 
-Telvax is a statically typed, compiled language for data, ML pipelines and AI serving. It is an early alpha.
+Telvax is a statically typed, compiled language for data, ML pipelines and AI serving. The 1.x core and the 2026 syntax are stable; advanced native, GPU and LLM features keep evolving.
 
 * [telvax/telvax](https://github.com/telvax/telvax): the compiler, runtime, standard library, CLI and docs.
 * [Telvax](https://telvax.github.io/): the unified site — landing pages, benchmarks, downloads and [documentation](https://telvax.github.io/docs/) (the tour, the standard library and the command line).
